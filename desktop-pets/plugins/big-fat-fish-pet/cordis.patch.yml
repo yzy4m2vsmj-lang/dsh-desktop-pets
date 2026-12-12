@@ -1,0 +1,3 @@
+- insert:
+    - id: big-fat-fish-pet
+      name: '@local/big-fat-fish-pet'

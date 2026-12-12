@@ -1,0 +1,30 @@
+{
+  "name": "@local/emilia-live2d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "艾米利亚 Live2D 桌宠：真 Live2D 模型渲染在 DSH 窗口上，会呼吸、眨眼、点一下换动作。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

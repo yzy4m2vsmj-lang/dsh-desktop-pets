@@ -1,0 +1,3 @@
+- insert:
+    - id: emilia-live2d
+      name: '@local/emilia-live2d'

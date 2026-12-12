@@ -1,0 +1,30 @@
+{
+  "name": "@local/big-fat-fish-pet",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "大肥鱼桌宠：DSH 界面里的一只蓝色鲸鱼娘，会飘、会眨眼、会甩尾巴，点一下会说话。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

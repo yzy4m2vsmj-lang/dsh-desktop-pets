@@ -1,0 +1,31 @@
+# NOTICE
+
+本仓库把代码与角色形象分开授权。
+
+## 1. 代码
+
+`plugins/`、`tools/` 下的全部源码采用 MIT（见 LICENSE）。
+
+## 2. 角色形象（粉丝二创，非官方）
+
+**大肥鱼** — 社区为 DeepSeek 的鲸鱼标识创作的拟人形象（蓝发、鲸尾、女仆装）。
+**艾米利亚（Emilia）** — 出自《Re:Zero - Starting Life in Another World》，原作：长月达平，角色设计：大塚真一郎，动画制作：White Fox，出版：KADOKAWA。
+
+`plugins/big-fat-fish-pet/client.js` 与 `plugins/emilia-pet/client.js` 里的 SVG 是本人手写的粉丝二创。
+
+- 仅供**个人、非商业**使用
+- 与 DeepSeek、KADOKAWA 及相关官方**无任何关联**，未获其授权或背书
+- 不得用于商业用途、付费分发或以官方名义发布
+- 权利人如要求下架，请联系仓库维护者移除对应文件
+
+## 3. Live2D 与渲染库
+
+- **Live2D Cubism Core**：版权归 Live2D Inc.。仓库**不分发**该运行时；`tools/emilia-live2d/build.mjs` 在构建时从官方地址 `cubism.live2d.com` 下载，使用时须遵守 Live2D 的 SDK 许可条款。
+- **Live2D 模型文件**（`.moc3`、贴图、动作）：仓库**不包含**任何模型。使用者需自备并遵守模型自身的授权，不得使用游戏提取素材做公开分发。
+- **[pixi.js](https://github.com/pixijs/pixijs)**：MIT
+- **[pixi-live2d-display](https://github.com/guansss/pixi-live2d-display)**：MIT
+- **[rollup](https://github.com/rollup/rollup)**、插件：MIT
+
+## 4. 平台
+
+插件面向 [DeepSeek Harness](https://github.com/deepseek-ai)（DSH）的客户端插件体系，使用其公开的 Slot 扩展点（`shell.overlay`）。本项目非 DSH 官方项目。

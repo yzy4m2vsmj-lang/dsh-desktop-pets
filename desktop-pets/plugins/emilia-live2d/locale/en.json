@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Emilia Live2D pet",
+    "description": "A real Live2D model rendered in the corner of the DSH window: she breathes, blinks, and plays a motion when clicked. The model is extracted game artwork, for local personal use only.",
+    "detail": "docs/DETAIL.md"
+  }
+}

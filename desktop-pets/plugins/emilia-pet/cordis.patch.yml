@@ -1,0 +1,3 @@
+- insert:
+    - id: emilia-pet
+      name: '@local/emilia-pet'

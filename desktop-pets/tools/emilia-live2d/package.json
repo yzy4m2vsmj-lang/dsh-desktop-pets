@@ -1,0 +1,13 @@
+{
+  "name": "emilia-live2d-build",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "pixi.js": "6.5.10",
+    "pixi-live2d-display": "0.4.0",
+    "rollup": "4.24.0",
+    "@rollup/plugin-node-resolve": "15.3.0",
+    "@rollup/plugin-commonjs": "28.0.1",
+    "@rollup/plugin-json": "6.1.0"
+  }
+}
